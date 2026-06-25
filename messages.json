@@ -1,0 +1,24 @@
+{
+  "messageID": "7921138372",
+  "messageNumber": 1,
+  "recipient": "+27718693002",
+  "messageText": "Test",
+  "messageHash": "79:1:TESTTEST",
+  "status": "stored"
+},
+{
+  "messageID": "1593734601",
+  "messageNumber": 1,
+  "recipient": "+27718693002",
+  "messageText": "Test",
+  "messageHash": "15:1:TESTTEST",
+  "status": "stored"
+},
+{
+  "messageID": "4491064425",
+  "messageNumber": 1,
+  "recipient": "+27614224080",
+  "messageText": "Are you coming home?",
+  "messageHash": "44:1:AREHOME",
+  "status": "stored"
+},
